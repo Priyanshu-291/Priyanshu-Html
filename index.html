@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Priyanshu Singh</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#e3f2fd,#fce4ec);
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    padding:70px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:42px;
+    letter-spacing:2px;
+}
+
+header p{
+    margin-top:12px;
+    font-size:18px;
+    opacity:0.9;
+}
+
+/* SECTIONS */
+section{
+    max-width:1000px;
+    margin:35px auto;
+    padding:30px;
+    background:white;
+    border-radius:14px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+section h2{
+    font-size:26px;
+    margin-bottom:20px;
+    position:relative;
+}
+
+section h2::after{
+    content:'';
+    width:65px;
+    height:4px;
+    background:#2c5364;
+    position:absolute;
+    bottom:-6px;
+    left:0;
+    border-radius:10px;
+}
+
+/* ABOUT */
+.about p{
+    line-height:1.8;
+    font-size:16px;
+}
+
+/* SKILLS */
+.skills ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.skills li{
+    list-style:none;
+    background:#2c5364;
+    color:white;
+    padding:14px;
+    text-align:center;
+    border-radius:10px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.skills li:hover{
+    background:#0f2027;
+    transform:scale(1.06);
+}
+
+/* PROJECTS */
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:22px;
+    margin-top:20px;
+}
+
+.project-card{
+    background:#f7f7f7;
+    padding:22px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 12px 22px rgba(0,0,0,0.2);
+}
+
+.project-card h3{
+    margin-bottom:10px;
+    color:#2c5364;
+}
+
+/* CONTACT */
+.contact p{
+    margin:10px 0;
+    font-size:16px;
+}
+
+.contact a{
+    display:inline-block;
+    margin-top:12px;
+    margin-right:12px;
+    padding:11px 20px;
+    background:#2c5364;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    background:#0f2027;
+}
+
+/* FOOTER */
+footer{
+    background:#0f2027;
+    color:white;
+    text-align:center;
+    padding:16px;
+    margin-top:45px;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    header h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Priyanshu Singh</h1>
+    <p>Aspiring Software Engineer | C • Python • Web Development</p>
+</header>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a dedicated and motivated student with a strong interest in
+        programming and problem solving. I enjoy learning new technologies
+        and building practical projects using C, Python and web technologies.
+    </p>
+</section>
+
+<section class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>C Programming</li>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Basic DSA</li>
+        <li>Problem Solving</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="projects-container">
+        <div class="project-card">
+            <h3>Array Operations in C</h3>
+            <p>Programs to find minimum, maximum and average of array elements.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Python Calculator</h3>
+            <p>Menu-driven calculator developed using Python.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>📧 Email: chauhanpriyanshu777@gmail.com</p>
+    <p>📞 Phone: 9118594380</p>
+
+    <a href="https://www.linkedin.com/in/priyanshu-singh-8419a2388" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Priyanshu-291" target="_blank">GitHub</a>
+</section>
+
+<footer>
+    <p>© 2026 Priyanshu Singh | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
